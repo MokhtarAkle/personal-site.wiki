@@ -34,7 +34,7 @@ _Implementatie interactiviteit_
 
 Ik wilde nu meerdere cubes toevoegen om de verschillende websites hun eigen textures en plaats te geven. Om de ruimte te verduidelijken heb ik er voor gekozen om een grid toe te voegen. De grid is ook een ingebouwd threlte object waardoor je deze makkelijk importeert en je gewenste opties meegeeft. Gebaseerd op mijn huidige begrip moet je de textures allemaal individueel met de textureloader initialiseren en toevoegen als material. Hetzelfde geldt voor de verschillende cubes dus ik heb de verschillende texture images geimporteerd en toegevoegd aan de boxes. Vervolgens heb ik de boxes een andere positie gegeven op het grid om een circel te vormen met alle websites. Ten slotte heb ik on:click events toegevoegd voor in en uit zoomen.
 
-Opzet meerdere cubes, textures en grid
+_Opzet meerdere cubes, textures en grid_  
 ![image](https://github.com/MokhtarAkle/personal-site/assets/45001009/3c1ba78c-1818-4427-a842-a2a58f249420)
 ![image](https://github.com/MokhtarAkle/personal-site/assets/45001009/d3a5b997-8ac6-4f3b-ae47-9cff65c6fa04)
 ![image](https://github.com/MokhtarAkle/personal-site/assets/45001009/8e8e578b-1805-4838-8204-67e926eddab0)
