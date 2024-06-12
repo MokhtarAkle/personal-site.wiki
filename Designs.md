@@ -1,4 +1,6 @@
 # Schetsen Persoonlijke site
+![20240612_125908](https://github.com/MokhtarAkle/personal-site/assets/45001009/0ca54286-3925-4112-9fdd-1f5bf11e3bd6)
+
 
 # Schetsen IT-talentlink
 ## Papier  
