@@ -40,6 +40,14 @@ _Opzet meerdere cubes, textures en grid_
 ![image](https://github.com/MokhtarAkle/personal-site/assets/45001009/8e8e578b-1805-4838-8204-67e926eddab0)
 ![image](https://github.com/MokhtarAkle/personal-site/assets/45001009/25f52905-3b32-4ad8-b64c-788eb9fb6c60)
 
+Om de toekomstige cubes dynamisch textures te geven heb ik besloten de github API te gebruiken om mijn repos op te halen. Hieruit wil ik thumbnails ophalen gebaseerd op de site link om deze te weergeven als een textujre. Om deze data op te halen heb ik gebruik gemaakt van een simpele fetch waarmee ik alle repos geregistreerd op mijn naam heb opgehaald en heb gemapd naar een nieuw object. Ik check daarna de namen van de repos op speciale karakters waarna ik deze vervang.
+
+_Github API implementatie_  
+![image](https://github.com/MokhtarAkle/personal-site/assets/45001009/04aeaebe-c71f-4ead-b99c-bea6e2d8af27)
+![image](https://github.com/MokhtarAkle/personal-site/assets/45001009/ac7598ad-7950-4d4d-9645-03ce6124ded5)
+
+
+
 # Integreren
 
 De site is live gezet met vercel met gebruik van de svelte auto-adapter.
